@@ -1,0 +1,48 @@
+.inputf-container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px; 
+}
+
+.inputf-field {
+    padding: 6px 10px;         
+    border: 2px solid #ccc;
+    border-radius: 4px;        
+    font-size: 14px;           
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.inputf-field:focus {
+    border-color: #1cb917;
+}
+
+.inputf-label {
+    margin-top: 4px;           
+    font-size: 12px;           
+    font-weight: 500;
+    color: #1cb917;
+}
+
+.inputf-container-readonly {
+    display: flex;
+    flex-direction: column;
+    padding: 6px;              
+    border-radius: 4px;
+    margin-bottom: 10px;        
+}
+
+.inputf-label-readonly {
+    font-size: 12px;          
+    margin-bottom: 4px;
+    font-weight: 500;
+    color: #1cb917;
+}
+
+.inputf-field-readonly {
+    padding: 6px 10px;         
+    border: none;
+    background-color: transparent;
+    font-size: 14px;          
+    outline: none;
+}

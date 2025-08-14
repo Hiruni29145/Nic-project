@@ -1,0 +1,31 @@
+.idform-container {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+
+.idform-card {
+    background-color: #007E003D;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    padding: 10px 0;
+    position: relative;
+}
+
+.idform-content {
+    padding: 20px;
+}
+
+.idform-group {
+    margin-bottom: 15px;
+}
+
+.idform-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}

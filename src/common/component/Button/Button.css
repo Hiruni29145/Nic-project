@@ -1,0 +1,26 @@
+.c-button {
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.c-button:hover {
+    opacity: 0.8;
+}
+
+.button-round {
+    border: none;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 100%;
+}
+
+.button-round:hover {
+    opacity: 0.8;
+}
